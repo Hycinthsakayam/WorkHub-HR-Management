@@ -1,0 +1,5 @@
+# Runtime
+pyodbc>=5.1
+
+# Tests use only the standard library (unittest + unittest.mock).
+# Optional: pytest can also run the same suite -> pip install pytest
