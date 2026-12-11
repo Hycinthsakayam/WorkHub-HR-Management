@@ -1,6 +1,6 @@
 # WorkHub – Employee and HR Management System
 
-My capstone project for the Hexaware training (Python track).
+Incremental capstone project for the Hexaware training
 
 WorkHub is a console app for a manufacturing company that still handles employee records, leave,
 timesheets, payroll inputs and performance reviews on paper and in Excel. It keeps everything in a
@@ -49,19 +49,3 @@ mongodb/     MongoDB scripts
 docs/        ER diagram
 ```
 
-## How to run
-
-1. Set up the database. In SSMS, run the files in `sql/` in order (`01`, `02`, `05` to `09`), or run
-   `powershell -ExecutionPolicy Bypass -File .\setup_databases.ps1`.
-2. Check `config.ini`. It's set up for `localhost\SQLEXPRESS` with Windows login.
-3. Install the driver package: `pip install -r requirements.txt`
-4. Start the app: `python -m main.main_module`
-
-Run the tests with `python -m unittest discover -s tests -t . -v`. To see the classes working
-without the database, run `python -m main.domain_demo`.
-
-## Notes
-
-- The leave entitlements (Annual 20 days, 25 for managers; Sick 10; Casual 6) and the payroll
-  formula are my own assumptions, because the case study doesn't define them.
-- I tested it on Python 3.12. The case study asks for 3.13, and it should work there too.
